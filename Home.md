@@ -12,19 +12,27 @@ This wiki is made to list all routes and functions.
 ### User
 
 - `POST /api/user/register`
-  **Parameters: username, name, email, password**
+  **Parameters: **username, name, email, password
 - `POST /api/user/login`
-  **Parameters: username, password**
+  **Parameters: **username, password
 - `POST /api/user/logout`
 - `POST /api/user/getsession`
   Gets current session username
 - `POST /api/user/delete`
 - `POST /api/user/update`
-  **Parameters: fields**
+  **Parameters: **fields
   Fields is a JSON fields object, which can contain username, name and password.
   
   
 
 ### Posts
-
+- `POST /api/posts/get`
+  **Parameters: **key (the Firebase key of the post)
+- `POST /api/posts/getall`
+- `POST /api/posts/create`
+  **Parameters: ** title, content, optionally categories (which is a JSON array)
+- `POST /api/posts/delete`
+  **Parameters: **key (the Firebase key of the post)
+- `POST /api/posts/update`
+  **Parameters: **key (the Firebase key of the post) and fields (a JSON fields object, which can contain title and content)
 ### Categories
