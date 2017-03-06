@@ -22,6 +22,11 @@ This wiki is made to list all routes and functions.
 - `POST /api/user/update`  
   **Parameters:** fields
   Fields is a JSON fields object, which can contain username, name and password.
+- `POST /api/user/get`
+  **Parameters:** username
+- `POST /api/user/getall`
+- `POST /api/user/getposts`
+  **Parameters:** username
   
 ### Posts
 - `POST /api/posts/get`  
